@@ -1,6 +1,6 @@
 <!-- weather-greeting:start -->
-# 🌍 G'day! Bit cloudy today☁️
-📍 Sydney: 20°C
+# 🌍 Hello! Rainy day☔
+📍 Los Angeles: 17°C
 <!-- weather-greeting:end -->
 
 <!-- vscode-stats:start -->
@@ -24,15 +24,18 @@ _npm download statistics temporarily unavailable_
 ### 🤖 gemini2.5flashによる直近30日の活動サマリー
 
 直近30日間の活動サマリー:
-直近30日間で**36回**ものコミット、お疲れ様でした！👏 素晴らしい活動量ですね！
+この30日間で合計40件のコミット、大変お疲れ様でした！素晴らしい活動量ですね👏
 
-**OpenShelf**リポジトリでは、主に依存関係の更新に精力的に取り組んでいましたね！`react-pdf`や`jsdom`を含む多数のnpmパッケージをDependabotでバージョンアップし、システムの健全性とセキュリティを高いレベルで維持してくれました。🛡️ 「security dependency alerts」の解決やlockfileの衝突対応、クロスプラットフォームなlockエントリの保持といった、細部にわたる修正でシステムの安定稼働に大きく貢献。複数回のステージングブランチのマージ（リリース）作業もお見事でした！🚀
+**OpenShelf** では、主にプロジェクトの安定性向上と最新状態の維持に大きく貢献されましたね！
+- stagingからmainへの**リリース作業**を複数回実施し、着実に新しい変更を本番環境へ反映させています🚀
+- `react-pdf`や`jsdom`など、Dependabotによる**多数の依存関係アップデート**をマージし、セキュリティ向上と最新のライブラリ活用を進めました。
+- また、**セキュリティアラートの解消**や、**ロックファイルのクロスプラットフォーム対応**といった細かい修正にも注力し、環境の再現性と堅牢性を高める重要な作業をこなされています✨
 
-また、**paper-tools**リポジトリでは`next`のバージョンアップを実施し、こちらでも依存関係の最適化を進めていますね。
+一方、**Audicle** では、npmの**依存関係グループの更新**を行い、最新の状態を保たれていましたね。
 
-多岐にわたる重要なタスクをこなし、プロジェクトの品質向上に尽力していただきありがとうございます！この調子でこれからも頑張りましょう！✨
+大規模なマージコミットからも、チーム全体の開発フローを円滑に進めるための貢献が伺えます。多岐にわたる重要なメンテナンス作業、本当にありがとうございます！これからもその調子で頑張ってください！💪
 
-_Total: 36 commits across 4 projects_
+_Total: 40 commits across 4 projects_
 
 <table>
   <tr>
@@ -43,7 +46,18 @@ _Total: 36 commits across 4 projects_
       <br />
       <sub><strong><a href="https://github.com/Hiroki-org/OpenShelf" target="_blank">OpenShelf</a></strong></sub>
       <br />
-      <sub>📊 32 commits (88.9%)</sub>
+      <sub>📊 32 commits (80.0%)</sub>
+      <br />
+      <sub>🔷 TypeScript </sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://github.com/Hiroki-org/Audicle" target="_blank">
+        <img src="https://opengraph.githubassets.com/1/Hiroki-org/Audicle" alt="Audicle" width="100%" />
+      </a>
+      <br />
+      <sub><strong><a href="https://github.com/Hiroki-org/Audicle" target="_blank">Audicle</a></strong></sub>
+      <br />
+      <sub>📊 4 commits (10.0%)</sub>
       <br />
       <sub>🔷 TypeScript </sub>
     </td>
@@ -54,20 +68,9 @@ _Total: 36 commits across 4 projects_
       <br />
       <sub><strong><a href="https://github.com/Hiroki-org/jules-extension" target="_blank">jules-extension</a></strong></sub>
       <br />
-      <sub>📊 3 commits (8.3%)</sub>
+      <sub>📊 3 commits (7.5%)</sub>
       <br />
       <sub>🔷 TypeScript ⭐ 22</sub>
-    </td>
-    <td align="center" width="33%">
-      <a href="https://github.com/Hiroki-org/paper-tools" target="_blank">
-        <img src="https://opengraph.githubassets.com/1/Hiroki-org/paper-tools" alt="paper-tools" width="100%" />
-      </a>
-      <br />
-      <sub><strong><a href="https://github.com/Hiroki-org/paper-tools" target="_blank">paper-tools</a></strong></sub>
-      <br />
-      <sub>📊 1 commits (2.8%)</sub>
-      <br />
-      <sub>🔷 TypeScript </sub>
     </td>
   </tr>
 </table>
