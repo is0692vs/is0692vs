@@ -1,6 +1,6 @@
 <!-- weather-greeting:start -->
-# 🌍 Hallo! Bewölkt heute☁️
-📍 Berlin: 1°C
+# 🌍 Bonjour! Le ciel est nuageux☁️
+📍 Lyon: 4°C
 <!-- weather-greeting:end -->
 
 <!-- vscode-stats:start -->
@@ -24,15 +24,9 @@ _npm download statistics temporarily unavailable_
 ### 🤖 gemini2.5flashによる直近30日の活動サマリー
 
 直近30日間の活動サマリー:
-直近30日間、お疲れ様でした！合計69件ものコミット、本当に素晴らしいですね🚀 リポジトリごとの主な活動はこちらです！
+直近30日間もお疲れ様でした！計69件ものコミット、本当に素晴らしいですね！🎉 各リポジトリの活動を振り返ってみましょう。
 
-📚 **OpenShelf**
-ステージングからメインへのリリース作業や、セキュリティアラートの迅速な解消を行いましたね！また、Dependabotを活用した`react-pdf`や`vitest`、`jsdom`などの依存関係のアップデートや、クロスプラットフォームでのロックファイル調整など、メンテナンスに精力的に取り組まれていて素晴らしいです✨
-
-🎧 **Audicle**
-`web-app-vercel`パッケージ周りを中心に、npm依存関係の一括アップデートをしっかり進められましたね！
-
-全体を通して、プロジェクトの安全性や開発環境を健やかに保つための地道な作業をたくさんこなされていて本当に頼もしいです。今月もその調子でファイトです！応援しています☕️
+📚 **OpenShelf** では、ステージングからメインへのリリース作業やマージが精力的に行われましたね！また、Dependabotを活用した`react-pdf`や`jsdom`、`vitest`などの依存関係のアップデートや、セキュリティアラートの解消、クロスプラットフォームのロックファイル調整など、アプリの安定性と
 
 _Total: 69 commits across 3 projects_
 
