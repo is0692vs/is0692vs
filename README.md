@@ -1,15 +1,15 @@
 <!-- weather-greeting:start -->
-# 🌍 你好！今天多云☁️
-📍 Beijing: 4°C
+# 🌍 ¡Hola! Día nublado☁️
+📍 Madrid: 7°C
 <!-- weather-greeting:end -->
 
 <!-- vscode-stats:start -->
 🚀 VSCode Extensions:
-- **[Jules Extension](https://github.com/is0692vs/jules-extension)**: 7,832 installs | ⭐ 4.5/5 (2 ratings) | v1.6.2
+- **[Jules Extension](https://github.com/is0692vs/jules-extension)**: 7,834 installs | ⭐ 4.5/5 (2 ratings) | v1.6.2
 - **[Code Mantra](https://github.com/is0692vs/code-mantra)**: 17 installs | ⭐ No ratings yet | v1.1.9
 - **[Link Canvas](https://github.com/is0692vs/link-canvas)**: 81 installs | ⭐ No ratings yet | v0.1.3
 
-![VSCode Extension Stats](https://quickchart.io/chart?c=%7B%22type%22%3A%22line%22%2C%22data%22%3A%7B%22labels%22%3A%5B%222026-11-06%22%2C%222026-11-07%22%2C%222026-11-08%22%2C%222026-11-09%22%2C%222026-11-10%22%2C%222026-11-11%22%2C%222026-11-12%22%2C%222026-11-13%22%2C%222026-11-14%22%2C%222026-11-15%22%2C%222026-11-16%22%2C%222026-11-17%22%2C%222026-11-18%22%2C%222026-11-19%22%2C%222026-11-20%22%2C%222026-11-21%22%2C%222026-11-22%22%2C%222026-11-23%22%2C%222026-11-24%22%2C%222026-11-25%22%2C%222026-11-26%22%2C%222026-11-27%22%2C%222026-11-28%22%2C%222026-11-29%22%2C%222026-11-30%22%2C%222026-12-01%22%2C%222026-12-02%22%2C%222026-12-03%22%2C%222026-12-04%22%2C%222026-12-05%22%5D%2C%22datasets%22%3A%5B%7B%22label%22%3A%22Jules%20Extension%22%2C%22data%22%3A%5B7750%2C7757%2C7759%2C7762%2C7764%2C7772%2C7775%2C7775%2C7778%2C7779%2C7782%2C7785%2C7789%2C7789%2C7791%2C7792%2C7796%2C7800%2C7806%2C7809%2C7812%2C7816%2C7817%2C7820%2C7820%2C7822%2C7827%2C7829%2C7831%2C7832%5D%2C%22borderColor%22%3A%22%239966FF%22%2C%22backgroundColor%22%3A%22transparent%22%2C%22tension%22%3A0.4%7D%2C%7B%22label%22%3A%22Code%20Mantra%22%2C%22data%22%3A%5B17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%5D%2C%22borderColor%22%3A%22%23FF9F40%22%2C%22backgroundColor%22%3A%22transparent%22%2C%22tension%22%3A0.4%7D%2C%7B%22label%22%3A%22Link%20Canvas%22%2C%22data%22%3A%5B79%2C79%2C79%2C79%2C79%2C79%2C79%2C79%2C79%2C79%2C79%2C79%2C80%2C80%2C80%2C80%2C80%2C81%2C81%2C81%2C81%2C81%2C81%2C81%2C81%2C81%2C81%2C81%2C81%2C81%5D%2C%22borderColor%22%3A%22%23FF6384%22%2C%22backgroundColor%22%3A%22transparent%22%2C%22tension%22%3A0.4%7D%5D%7D%2C%22options%22%3A%7B%22title%22%3A%7B%22display%22%3Atrue%2C%22text%22%3A%22VSCode%20Extension%20Installs%22%7D%2C%22scales%22%3A%7B%22yAxes%22%3A%5B%7B%22ticks%22%3A%7B%22beginAtZero%22%3Atrue%7D%7D%5D%7D%7D%7D&width=800&height=400)
+![VSCode Extension Stats](https://quickchart.io/chart?c=%7B%22type%22%3A%22line%22%2C%22data%22%3A%7B%22labels%22%3A%5B%222026-11-06%22%2C%222026-11-07%22%2C%222026-11-08%22%2C%222026-11-09%22%2C%222026-11-10%22%2C%222026-11-11%22%2C%222026-11-12%22%2C%222026-11-13%22%2C%222026-11-14%22%2C%222026-11-15%22%2C%222026-11-16%22%2C%222026-11-17%22%2C%222026-11-18%22%2C%222026-11-19%22%2C%222026-11-20%22%2C%222026-11-21%22%2C%222026-11-22%22%2C%222026-11-23%22%2C%222026-11-24%22%2C%222026-11-25%22%2C%222026-11-26%22%2C%222026-11-27%22%2C%222026-11-28%22%2C%222026-11-29%22%2C%222026-11-30%22%2C%222026-12-01%22%2C%222026-12-02%22%2C%222026-12-03%22%2C%222026-12-04%22%2C%222026-12-05%22%5D%2C%22datasets%22%3A%5B%7B%22label%22%3A%22Jules%20Extension%22%2C%22data%22%3A%5B7750%2C7757%2C7759%2C7762%2C7764%2C7772%2C7775%2C7775%2C7778%2C7779%2C7782%2C7785%2C7789%2C7789%2C7791%2C7792%2C7796%2C7800%2C7806%2C7809%2C7812%2C7816%2C7817%2C7820%2C7820%2C7822%2C7827%2C7829%2C7831%2C7834%5D%2C%22borderColor%22%3A%22%239966FF%22%2C%22backgroundColor%22%3A%22transparent%22%2C%22tension%22%3A0.4%7D%2C%7B%22label%22%3A%22Code%20Mantra%22%2C%22data%22%3A%5B17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%5D%2C%22borderColor%22%3A%22%23FF9F40%22%2C%22backgroundColor%22%3A%22transparent%22%2C%22tension%22%3A0.4%7D%2C%7B%22label%22%3A%22Link%20Canvas%22%2C%22data%22%3A%5B79%2C79%2C79%2C79%2C79%2C79%2C79%2C79%2C79%2C79%2C79%2C79%2C80%2C80%2C80%2C80%2C80%2C81%2C81%2C81%2C81%2C81%2C81%2C81%2C81%2C81%2C81%2C81%2C81%2C81%5D%2C%22borderColor%22%3A%22%23FF6384%22%2C%22backgroundColor%22%3A%22transparent%22%2C%22tension%22%3A0.4%7D%5D%7D%2C%22options%22%3A%7B%22title%22%3A%7B%22display%22%3Atrue%2C%22text%22%3A%22VSCode%20Extension%20Installs%22%7D%2C%22scales%22%3A%7B%22yAxes%22%3A%5B%7B%22ticks%22%3A%7B%22beginAtZero%22%3Atrue%7D%7D%5D%7D%7D%7D&width=800&height=400)
 <!-- vscode-stats:end -->
 
 <!-- stats:start -->
@@ -24,17 +24,17 @@ _npm download statistics temporarily unavailable_
 ### 🤖 gemini2.5flashによる直近30日の活動サマリー
 
 直近30日間の活動サマリー:
-直近30日間もお疲れ様でした！計69回のコミット、本当によく頑張りましたね🎉
+直近30日間もお疲れ様でした！計69件のコミット、本当によく頑張りましたね🎉
 
 今回の主な作業内容はこちらです！
 
 📚 **OpenShelf**
-ステージングからメインへのリリース作業やマージ対応を中心に、精力的に進められましたね！また、Dependabotを活用した`react-pdf`や`jsdom`、`vitest`などの依存関係のアップデートや脆弱性対応、クロスプラットフォームのロックファイル修正など、プロジェクトの安全・安定稼働に向けた保守・メンテナンスをたっぷりこなしてくださいました🛡️✨
+ステージングからメインへのリリース作業や、Dependabotを活用した依存関係（react-pdfやjsdom、vitestなど）のアップデート・セキュリティアラートの解消を中心に精力的に進めましたね！クロスプラットフォームでのロックファイル調整やテストツールの互換性対応など、保守・運用面をしっかり支えていて素晴らしいです✨
 
 🎧 **Audicle**
-こちらでもweb-app-vercelのnpm依存関係グループのアップデート（30件もの更新！）を行い、環境をしっかりと最新の状態に保ってくれましたね📦🚀
+web-app-vercelの依存関係パッケージのアップデート（30件もの更新！）を行い、環境のメンテナンスをしっかりとやり遂げましたね👏
 
-細やかなメンテナンスや依存関係の整理は地道で大変ですが、プロダクトの健康を保つためにとても重要な作業です。今月も大活躍でした！この調子で明日も楽しくいきましょう〜！応援しています☕️
+たくさんの依存関係管理やリリース対応は地道で大変な作業ですが、プロジェクトの安定稼働に直結するとても重要なタスクです。この調子で次の開発も楽しく進めていきましょう！応援しています☕🚀
 
 _Total: 69 commits across 3 projects_
 
