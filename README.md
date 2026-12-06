@@ -1,6 +1,6 @@
 <!-- weather-greeting:start -->
-# 🌍 Bonjour! Le ciel est nuageux☁️
-📍 Paris: 4°C
+# 🌍 こんにちは！あめがふってますね☔
+📍 Fukuoka: 18°C
 <!-- weather-greeting:end -->
 
 <!-- vscode-stats:start -->
@@ -24,18 +24,18 @@ _npm download statistics temporarily unavailable_
 ### 🤖 gemini2.5flashによる直近30日の活動サマリー
 
 直近30日間の活動サマリー:
-お疲れ様です！この30日間もたくさんの開発、本当にお疲れ様でした✨
-総コミット数 **69件** と、とても精力的に動かれていましたね！
+直近30日間、お疲れ様でした！合計69件ものコミット、本当に素晴らしいですね！🎉
 
-各リポジトリの活動は以下の通りです！
+今回の主な作業内容はこちらです👇
 
 📚 **OpenShelf**
-ステージングからメインへのリリースやマージ作業を着実に進めつつ、Dependabotを活用した依存関係の定期アップデートやセキュリティアラートの解消にしっかり取り組まれていますね！さらに、Vitestのバージョンアップやクロスプラットフォーム向けのロックファイル調整など、開発環境の保守・安定化にも力を入れていて素晴らしいです✨
+ステージングからメインへのリリース作業や、JS-DOMおよびReact関連のアップデートを精力的に進めましたね！また、Vitestのバージョンアップや、依存関係のセキュリティアラート対応、ロックファイルのクロスプラットフォーム対応など、アプリの安定性と安全性を高めるメンテナンスをたっぷり頑張りました✨
 
-🎸 **Audicle**
-web-app-vercel周りのnpm依存関係のアップデート対応を行いましたね！細かなメンテナンスも怠らず、アプリの足回りをしっかり支えていてお見事です👏
+🎧 **Audicle**
+Dependabotを活用したWebアプリ関連のパッケージ（npm依存関係）の一括アップデートをスムーズに完了させましたね！
 
-全体を通して、プロジェクトの安全性やメンテナンス性を高めるための基盤づくりをコツコツと進められた1ヶ月でしたね。この調子で、次の開発も楽しく進めていきましょう！応援しています☕️🚀
+コツコツと環境を整え、安全性を保つためのリファクタリングや保守作業は地道で大変ですが、プロジェクトの大きな支えになっています☕️
+今月もこの調子で、無理せず楽しく開発を進めていきましょう！応援しています🚀
 
 _Total: 69 commits across 3 projects_
 
@@ -96,11 +96,22 @@ _Total: 69 commits across 3 projects_
       <sub>CHANMINA</sub>
     </td>
     <td align="center">
+      <a href="https://open.spotify.com/track/1DkRsJu6pgBkyt016HlPdZ" target="_blank">
+        <img src="https://i.scdn.co/image/ab67616d0000b2730d6f969b277e5f515eeb2209" alt="恋、はじめました。" width="120" />
+      </a>
+      <br />
+      <sub><strong>#2</strong></sub>
+      <br />
+      <sub>恋、はじめました。</sub>
+      <br />
+      <sub>=LOVE</sub>
+    </td>
+    <td align="center">
       <a href="https://open.spotify.com/track/3xUQAdNRIJIZwMaABAW30d" target="_blank">
         <img src="https://i.scdn.co/image/ab67616d0000b2734cd6430c81db387bb7bed830" alt="飯伏幸太のテーマ 「Golden☆Star 2020ver.」" width="120" />
       </a>
       <br />
-      <sub><strong>#2</strong></sub>
+      <sub><strong>#3</strong></sub>
       <br />
       <sub>飯伏幸太のテーマ 「Golden☆Star 2020ver.」</sub>
       <br />
@@ -111,7 +122,7 @@ _Total: 69 commits across 3 projects_
         <img src="https://i.scdn.co/image/ab67616d0000b2734213a378e5874aa470dc4ee6" alt="キス・ミー・パティシエ" width="120" />
       </a>
       <br />
-      <sub><strong>#3</strong></sub>
+      <sub><strong>#4</strong></sub>
       <br />
       <sub>キス・ミー・パティシエ</sub>
       <br />
@@ -122,22 +133,11 @@ _Total: 69 commits across 3 projects_
         <img src="https://i.scdn.co/image/ab67616d0000b2734268bc88fbf09ed9f53924a2" alt="美人 - From THE FIRST TAKE" width="120" />
       </a>
       <br />
-      <sub><strong>#4</strong></sub>
+      <sub><strong>#5</strong></sub>
       <br />
       <sub>美人 - From THE FIRST TAKE</sub>
       <br />
       <sub>CHANMINA</sub>
-    </td>
-    <td align="center">
-      <a href="https://open.spotify.com/track/1DkRsJu6pgBkyt016HlPdZ" target="_blank">
-        <img src="https://i.scdn.co/image/ab67616d0000b2730d6f969b277e5f515eeb2209" alt="恋、はじめました。" width="120" />
-      </a>
-      <br />
-      <sub><strong>#5</strong></sub>
-      <br />
-      <sub>恋、はじめました。</sub>
-      <br />
-      <sub>=LOVE</sub>
     </td>
   </tr>
 </table>
