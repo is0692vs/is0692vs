@@ -1,15 +1,15 @@
 <!-- weather-greeting:start -->
-# 🌍 ¡Hola! Está lloviendo☔
-📍 Buenos Aires: 25°C
+# 🌍 Bonjour! Le ciel est nuageux☁️
+📍 Paris: 4°C
 <!-- weather-greeting:end -->
 
 <!-- vscode-stats:start -->
 🚀 VSCode Extensions:
-- **[Jules Extension](https://github.com/is0692vs/jules-extension)**: 7,834 installs | ⭐ 4.5/5 (2 ratings) | v1.6.2
+- **[Jules Extension](https://github.com/is0692vs/jules-extension)**: 7,836 installs | ⭐ 4.5/5 (2 ratings) | v1.6.2
 - **[Code Mantra](https://github.com/is0692vs/code-mantra)**: 17 installs | ⭐ No ratings yet | v1.1.9
 - **[Link Canvas](https://github.com/is0692vs/link-canvas)**: 81 installs | ⭐ No ratings yet | v0.1.3
 
-![VSCode Extension Stats](https://quickchart.io/chart?c=%7B%22type%22%3A%22line%22%2C%22data%22%3A%7B%22labels%22%3A%5B%222026-11-07%22%2C%222026-11-08%22%2C%222026-11-09%22%2C%222026-11-10%22%2C%222026-11-11%22%2C%222026-11-12%22%2C%222026-11-13%22%2C%222026-11-14%22%2C%222026-11-15%22%2C%222026-11-16%22%2C%222026-11-17%22%2C%222026-11-18%22%2C%222026-11-19%22%2C%222026-11-20%22%2C%222026-11-21%22%2C%222026-11-22%22%2C%222026-11-23%22%2C%222026-11-24%22%2C%222026-11-25%22%2C%222026-11-26%22%2C%222026-11-27%22%2C%222026-11-28%22%2C%222026-11-29%22%2C%222026-11-30%22%2C%222026-12-01%22%2C%222026-12-02%22%2C%222026-12-03%22%2C%222026-12-04%22%2C%222026-12-05%22%2C%222026-12-06%22%5D%2C%22datasets%22%3A%5B%7B%22label%22%3A%22Jules%20Extension%22%2C%22data%22%3A%5B7757%2C7759%2C7762%2C7764%2C7772%2C7775%2C7775%2C7778%2C7779%2C7782%2C7785%2C7789%2C7789%2C7791%2C7792%2C7796%2C7800%2C7806%2C7809%2C7812%2C7816%2C7817%2C7820%2C7820%2C7822%2C7827%2C7829%2C7831%2C7834%2C7834%5D%2C%22borderColor%22%3A%22%239966FF%22%2C%22backgroundColor%22%3A%22transparent%22%2C%22tension%22%3A0.4%7D%2C%7B%22label%22%3A%22Code%20Mantra%22%2C%22data%22%3A%5B17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%5D%2C%22borderColor%22%3A%22%23FF9F40%22%2C%22backgroundColor%22%3A%22transparent%22%2C%22tension%22%3A0.4%7D%2C%7B%22label%22%3A%22Link%20Canvas%22%2C%22data%22%3A%5B79%2C79%2C79%2C79%2C79%2C79%2C79%2C79%2C79%2C79%2C79%2C80%2C80%2C80%2C80%2C80%2C81%2C81%2C81%2C81%2C81%2C81%2C81%2C81%2C81%2C81%2C81%2C81%2C81%2C81%5D%2C%22borderColor%22%3A%22%23FF6384%22%2C%22backgroundColor%22%3A%22transparent%22%2C%22tension%22%3A0.4%7D%5D%7D%2C%22options%22%3A%7B%22title%22%3A%7B%22display%22%3Atrue%2C%22text%22%3A%22VSCode%20Extension%20Installs%22%7D%2C%22scales%22%3A%7B%22yAxes%22%3A%5B%7B%22ticks%22%3A%7B%22beginAtZero%22%3Atrue%7D%7D%5D%7D%7D%7D&width=800&height=400)
+![VSCode Extension Stats](https://quickchart.io/chart?c=%7B%22type%22%3A%22line%22%2C%22data%22%3A%7B%22labels%22%3A%5B%222026-11-07%22%2C%222026-11-08%22%2C%222026-11-09%22%2C%222026-11-10%22%2C%222026-11-11%22%2C%222026-11-12%22%2C%222026-11-13%22%2C%222026-11-14%22%2C%222026-11-15%22%2C%222026-11-16%22%2C%222026-11-17%22%2C%222026-11-18%22%2C%222026-11-19%22%2C%222026-11-20%22%2C%222026-11-21%22%2C%222026-11-22%22%2C%222026-11-23%22%2C%222026-11-24%22%2C%222026-11-25%22%2C%222026-11-26%22%2C%222026-11-27%22%2C%222026-11-28%22%2C%222026-11-29%22%2C%222026-11-30%22%2C%222026-12-01%22%2C%222026-12-02%22%2C%222026-12-03%22%2C%222026-12-04%22%2C%222026-12-05%22%2C%222026-12-06%22%5D%2C%22datasets%22%3A%5B%7B%22label%22%3A%22Jules%20Extension%22%2C%22data%22%3A%5B7757%2C7759%2C7762%2C7764%2C7772%2C7775%2C7775%2C7778%2C7779%2C7782%2C7785%2C7789%2C7789%2C7791%2C7792%2C7796%2C7800%2C7806%2C7809%2C7812%2C7816%2C7817%2C7820%2C7820%2C7822%2C7827%2C7829%2C7831%2C7834%2C7836%5D%2C%22borderColor%22%3A%22%239966FF%22%2C%22backgroundColor%22%3A%22transparent%22%2C%22tension%22%3A0.4%7D%2C%7B%22label%22%3A%22Code%20Mantra%22%2C%22data%22%3A%5B17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%5D%2C%22borderColor%22%3A%22%23FF9F40%22%2C%22backgroundColor%22%3A%22transparent%22%2C%22tension%22%3A0.4%7D%2C%7B%22label%22%3A%22Link%20Canvas%22%2C%22data%22%3A%5B79%2C79%2C79%2C79%2C79%2C79%2C79%2C79%2C79%2C79%2C79%2C80%2C80%2C80%2C80%2C80%2C81%2C81%2C81%2C81%2C81%2C81%2C81%2C81%2C81%2C81%2C81%2C81%2C81%2C81%5D%2C%22borderColor%22%3A%22%23FF6384%22%2C%22backgroundColor%22%3A%22transparent%22%2C%22tension%22%3A0.4%7D%5D%7D%2C%22options%22%3A%7B%22title%22%3A%7B%22display%22%3Atrue%2C%22text%22%3A%22VSCode%20Extension%20Installs%22%7D%2C%22scales%22%3A%7B%22yAxes%22%3A%5B%7B%22ticks%22%3A%7B%22beginAtZero%22%3Atrue%7D%7D%5D%7D%7D%7D&width=800&height=400)
 <!-- vscode-stats:end -->
 
 <!-- stats:start -->
@@ -24,17 +24,18 @@ _npm download statistics temporarily unavailable_
 ### 🤖 gemini2.5flashによる直近30日の活動サマリー
 
 直近30日間の活動サマリー:
-この30日間もお疲れ様でした！計69件のコミット、本当によく頑張りましたね🎉
+お疲れ様です！この30日間もたくさんの開発、本当にお疲れ様でした✨
+総コミット数 **69件** と、とても精力的に動かれていましたね！
 
-今月の主な作業内容はこちらです！
+各リポジトリの活動は以下の通りです！
 
 📚 **OpenShelf**
-ステージングからメインへのリリース作業や、Dependabotを活用したパッケージのアップデート（react-pdfやjsdom、vitestなどの更新）を精力的に進めましたね！また、セキュリティアラートの解消やクロスプラットフォーム対応のロックファイル調整など、アプリの安全性と安定性を高める地道で大切なメンテナンスが光っています✨
+ステージングからメインへのリリースやマージ作業を着実に進めつつ、Dependabotを活用した依存関係の定期アップデートやセキュリティアラートの解消にしっかり取り組まれていますね！さらに、Vitestのバージョンアップやクロスプラットフォーム向けのロックファイル調整など、開発環境の保守・安定化にも力を入れていて素晴らしいです✨
 
-🎧 **Audicle**
-web-app-vercel周りの依存関係のアップデート（npm-dependenciesグループの30件もの更新！）をしっかり行い、こちらも環境を最新かつ健全に保ってくれましたね👏
+🎸 **Audicle**
+web-app-vercel周りのnpm依存関係のアップデート対応を行いましたね！細かなメンテナンスも怠らず、アプリの足回りをしっかり支えていてお見事です👏
 
-コツコツとした依存関係の管理やメンテナンスは開発の土台を支えるすごく大切な仕事です。これだけの量をやり切ったあなたは素晴らしいです！次の開発もこの調子で楽しくいきましょう🚀応援しています！
+全体を通して、プロジェクトの安全性やメンテナンス性を高めるための基盤づくりをコツコツと進められた1ヶ月でしたね。この調子で、次の開発も楽しく進めていきましょう！応援しています☕️🚀
 
 _Total: 69 commits across 3 projects_
 
@@ -106,26 +107,26 @@ _Total: 69 commits across 3 projects_
       <sub>NJPW(新日本プロレスリング株式会社)</sub>
     </td>
     <td align="center">
-      <a href="https://open.spotify.com/track/3eRc3AWjXOqcNujw8U01ep" target="_blank">
-        <img src="https://i.scdn.co/image/ab67616d0000b2734268bc88fbf09ed9f53924a2" alt="美人 - From THE FIRST TAKE" width="120" />
-      </a>
-      <br />
-      <sub><strong>#3</strong></sub>
-      <br />
-      <sub>美人 - From THE FIRST TAKE</sub>
-      <br />
-      <sub>CHANMINA</sub>
-    </td>
-    <td align="center">
       <a href="https://open.spotify.com/track/0awDhtiMxhWAdUe1VIsjaX" target="_blank">
         <img src="https://i.scdn.co/image/ab67616d0000b2734213a378e5874aa470dc4ee6" alt="キス・ミー・パティシエ" width="120" />
       </a>
       <br />
-      <sub><strong>#4</strong></sub>
+      <sub><strong>#3</strong></sub>
       <br />
       <sub>キス・ミー・パティシエ</sub>
       <br />
       <sub>CANDY TUNE</sub>
+    </td>
+    <td align="center">
+      <a href="https://open.spotify.com/track/3eRc3AWjXOqcNujw8U01ep" target="_blank">
+        <img src="https://i.scdn.co/image/ab67616d0000b2734268bc88fbf09ed9f53924a2" alt="美人 - From THE FIRST TAKE" width="120" />
+      </a>
+      <br />
+      <sub><strong>#4</strong></sub>
+      <br />
+      <sub>美人 - From THE FIRST TAKE</sub>
+      <br />
+      <sub>CHANMINA</sub>
     </td>
     <td align="center">
       <a href="https://open.spotify.com/track/1DkRsJu6pgBkyt016HlPdZ" target="_blank">
