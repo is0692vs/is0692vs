@@ -1,6 +1,6 @@
 <!-- weather-greeting:start -->
-# 🌍 Olá! Dia chuvoso☔
-📍 Lisbon: 16°C
+# 🌍 Hello! Foggy and cloudy☁️
+📍 San Francisco: 9°C
 <!-- weather-greeting:end -->
 
 <!-- vscode-stats:start -->
@@ -24,16 +24,17 @@ _npm download statistics temporarily unavailable_
 ### 🤖 gemini2.5flashによる直近30日の活動サマリー
 
 直近30日間の活動サマリー:
-直近30日間、合計58件のコミット、お疲れ様です！☕✨
-それぞれのプロジェクトでの頑張りをまとめましたよ！
+直近30日間、合計58件のコミットお疲れ様です！☕✨
+各リポジトリの活動状況をまとめましたよ。
 
-📚 **OpenShelf**
-ステージングからメインへのリリース作業やマージをたくさん進めましたね！また、Dependabotを活用した`react-pdf`や`jsdom`、`vitest`などの依存関係の定期的なアップデートや競合解消もしっかり対応してコードを健全に保ちました。クロスプラットフォームな依存関係（esbuildやcanvas）の修正や、テストツールの互換性向上もバッチリです！さらに、Codecov全体で90%達成という素晴らしいマイルストーンもお見事です🎉
+* **[OpenShelf]**
+  stagingからmainへのリリースやマージ作業を進めつつ、`react-pdf`や`jsdom`、`vitest`などの依存関係（Dependabot）のアップデートやロックファイルの調整を精力的に行いましたね！また、クロスプラットフォームなoptional依存関係の保持や、テスト環境・Codecov全体の90%達成に向けた素晴らしい修正も光っています🎉
 
-🌐 **Audicle**
-`packages/web-app-vercel`を中心としたnpm依存関係グループのアップデート（30件の更新！）を力強くやり遂げましたね！Webアプリの基盤をしっかり支える大切な作業お疲れ様です。
+* **[Audicle]**
+  npm-dependenciesグループの複数の依存関係アップデート対応をしっかりと完了させましたね！🛠️
 
-引き続き、この調子で楽しく開発を進めていきましょう！応援しています🚀😊
+様々なライブラリのバージョンアップやリリース作業など、地道で大切なメンテナンスをたくさんこなされていて本当に素晴らしいです👏
+寒暖差も激しい時期ですので、体調に気をつけながらこの調子で頑張っていきましょう！応援しています🚀
 
 _Total: 58 commits across 3 projects_
 
