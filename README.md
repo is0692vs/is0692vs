@@ -1,6 +1,6 @@
 <!-- weather-greeting:start -->
-# 🌍 Hallo! Bewölkt heute☁️
-📍 Berlin: 0°C
+# 🌍 ¡Hola! Día soleado☀️
+📍 Mexico City: 18°C
 <!-- weather-greeting:end -->
 
 <!-- vscode-stats:start -->
@@ -24,21 +24,15 @@ _npm download statistics temporarily unavailable_
 ### 🤖 gemini2.5flashによる直近30日の活動サマリー
 
 直近30日間の活動サマリー:
-お疲れ様です！直近30日間の開発お疲れ様でした✨
-合計40件のコミット、本当によく頑張りましたね！各リポジトリの活動を振り返ってみましょう。
+直近30日間、合計60件のコミットお疲れ様でした！✨ 各リポジトリでの素晴らしい活動内容を振り返ってみましょう！
 
 📚 **OpenShelf**
-全体の大部分を占めるこちらのメインリポジトリでは、数々の素晴らしい進捗がありましたね！
-Dependabotを活用した`react-pdf`や`vitest`などのパッケージのアップデート、開発・本番環境の依存関係メンテナンスをコツコツ進めてくださりありがとうございます。さらに、クロスプラットフォームな依存関係の修正や、`vitest`関連のツール調整で環境もバッチリ安定しました🛠️
-何といっても、テスト関連の強化が目覚ましいです！Codecov全体で90%達成や、API・Webの未検証分岐・エラーパスをカバーするテストをなんと65ケース（約300件超の追加！）も網羅し、品質がグッと向上しましたね🎉 スムーズなステージングからメインへのリリース運用も素晴らしいです！
+ステージングからメインへのリリース作業や、`react-pdf`、`hono`などの依存関係（Dependabot）のアップデートをコツコツ進めてくださいましたね！🔧 さらに、`vitest`関連のツール修正やOSV脆弱性の解消といったセキュリティ強化、クロスプラットフォーム対応のオプション依存関係の維持もバッチリです✨ そして、Codecov全体90%達成もお見事です！🎉
 
-🎧 **Audicle**
-こちらのWebアプリ関連リポジトリでも大活躍でしたね！
-Dependabotによるnpm依存関係グループの複数アップデート（30件もの更新！）をしっかりとマージし、さらにサポートされているTypeScriptバージョンに合わせたLintエラーの修正も完璧にこなされています👏 コードの健全性がしっかり保たれていますね！
+📦 **Audicle**
+`web-app-vercel`パッケージを中心としたnpm依存
 
-品質向上から細やかな環境整備、依存関係のアップデートまで、手堅くアグレッシブに進められていて本当に素晴らしいです。この調子で次の開発も楽しく頑張っていきましょう！応援しています🚀
-
-_Total: 40 commits across 3 projects_
+_Total: 60 commits across 3 projects_
 
 <table>
   <tr>
@@ -49,7 +43,7 @@ _Total: 40 commits across 3 projects_
       <br />
       <sub><strong><a href="https://github.com/Hiroki-org/OpenShelf" target="_blank">OpenShelf</a></strong></sub>
       <br />
-      <sub>📊 36 commits (90.0%)</sub>
+      <sub>📊 56 commits (93.3%)</sub>
       <br />
       <sub>🔷 TypeScript </sub>
     </td>
@@ -60,7 +54,7 @@ _Total: 40 commits across 3 projects_
       <br />
       <sub><strong><a href="https://github.com/Hiroki-org/Audicle" target="_blank">Audicle</a></strong></sub>
       <br />
-      <sub>📊 4 commits (10.0%)</sub>
+      <sub>📊 4 commits (6.7%)</sub>
       <br />
       <sub>🔷 TypeScript ⭐ 1</sub>
     </td>
