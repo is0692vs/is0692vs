@@ -1,6 +1,6 @@
 <!-- weather-greeting:start -->
-# 🌍 안녕하세요! 눈이 오네요❄️
-📍 Seoul: 1°C
+# 🌍 Hello! Rather cloudy today☁️
+📍 London: 13°C
 <!-- weather-greeting:end -->
 
 <!-- vscode-stats:start -->
@@ -24,16 +24,9 @@ _npm download statistics temporarily unavailable_
 ### 🤖 gemini2.5flashによる直近30日の活動サマリー
 
 直近30日間の活動サマリー:
-直近30日間、合計60件のコミットお疲れ様でした！✨ 各リポジトリでの主な活動は以下の通りです！
+直近30日間は合計60件のコミット、お疲れ様です！☕✨それぞれのプロジェクトでの頑張りをまとめましたよ！
 
-📚 **OpenShelf**
-ステージングからメインへのリリース作業を進めつつ、`react-pdf`や`hono`などのパッケージ更新、開発依存関係のDependabot対応を精力的に行いましたね！また、Vitest互換ツールの修正やOSV脆弱性の解消、クロスプラットフォーム対応の強化など、アプリの安定性向上にもしっかり取り組まれています。さらに、Codecovで全体90%を達成したのも素晴らしい成果ですね🎉
-
-🛠️ **Audicle**
-`web-app-vercel`パッケージ周りのDependabotによる依存関係のアップデート（30件もの更新！）をスムーズにマージし、環境のメンテナンスをしっかりと進めましたね！🚀
-
-全体を通して、依存関係のキャッチアップやセキュリティ対応、品質改善など、基盤を支えるとても大切な作業をたくさんこなされています👏
-日々の地道な積み重ねがプロダクトの信頼性を高めていますね。この調子で今月も楽しく開発を進めていきましょう！応援しています！🌟
+- **OpenShelf**では、staging
 
 _Total: 60 commits across 3 projects_
 
@@ -94,22 +87,11 @@ _Total: 60 commits across 3 projects_
       <sub>=LOVE</sub>
     </td>
     <td align="center">
-      <a href="https://open.spotify.com/track/3xUQAdNRIJIZwMaABAW30d" target="_blank">
-        <img src="https://i.scdn.co/image/ab67616d0000b2734cd6430c81db387bb7bed830" alt="飯伏幸太のテーマ 「Golden☆Star 2020ver.」" width="120" />
-      </a>
-      <br />
-      <sub><strong>#2</strong></sub>
-      <br />
-      <sub>飯伏幸太のテーマ 「Golden☆Star 2020ver.」</sub>
-      <br />
-      <sub>NJPW(新日本プロレスリング株式会社)</sub>
-    </td>
-    <td align="center">
       <a href="https://open.spotify.com/track/0awDhtiMxhWAdUe1VIsjaX" target="_blank">
         <img src="https://i.scdn.co/image/ab67616d0000b2734213a378e5874aa470dc4ee6" alt="キス・ミー・パティシエ" width="120" />
       </a>
       <br />
-      <sub><strong>#3</strong></sub>
+      <sub><strong>#2</strong></sub>
       <br />
       <sub>キス・ミー・パティシエ</sub>
       <br />
@@ -120,11 +102,22 @@ _Total: 60 commits across 3 projects_
         <img src="https://i.scdn.co/image/ab67616d0000b273aa582122453603bedbdc4cec" alt="飯伏幸太のテーマ｢Golden Star｣" width="120" />
       </a>
       <br />
-      <sub><strong>#4</strong></sub>
+      <sub><strong>#3</strong></sub>
       <br />
       <sub>飯伏幸太のテーマ｢Golden Star｣</sub>
       <br />
       <sub>NJPW</sub>
+    </td>
+    <td align="center">
+      <a href="https://open.spotify.com/track/3xUQAdNRIJIZwMaABAW30d" target="_blank">
+        <img src="https://i.scdn.co/image/ab67616d0000b2734cd6430c81db387bb7bed830" alt="飯伏幸太のテーマ 「Golden☆Star 2020ver.」" width="120" />
+      </a>
+      <br />
+      <sub><strong>#4</strong></sub>
+      <br />
+      <sub>飯伏幸太のテーマ 「Golden☆Star 2020ver.」</sub>
+      <br />
+      <sub>NJPW(新日本プロレスリング株式会社)</sub>
     </td>
     <td align="center">
       <a href="https://open.spotify.com/track/0K59RfNlwC8W789zMNokE3" target="_blank">
