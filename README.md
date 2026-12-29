@@ -1,6 +1,6 @@
 <!-- weather-greeting:start -->
-# 🌍 おはよう！大雪だね❄️
-📍 Sapporo: -8°C
+# 🌍 你好！今天多云☁️
+📍 Beijing: -6°C
 <!-- weather-greeting:end -->
 
 <!-- vscode-stats:start -->
@@ -24,9 +24,16 @@ _npm download statistics temporarily unavailable_
 ### 🤖 gemini2.5flashによる直近30日の活動サマリー
 
 直近30日間の活動サマリー:
-直近30日間もお疲れ様でした！計54回のコミットで、コツ
+直近30日間もお疲れ様でした！計69件のコミット、本当によく頑張りましたね🎉
 
-_Total: 54 commits across 3 projects_
+今回の主な活動内容はこちらです👇
+
+* **Audicle**では、Chrome拡張機能のJestテスト環境の再構築やnpm CIの復旧、そしてパッケージの大規模なセキュリティ脆弱性対応（Dependabotアラートの解消やSupabaseクライアントの移行など）を精力的に進めましたね！🛠️✨
+* **OpenShelf**では、stagingからmainへのリリース作業をはじめ、Dependabotによる依存関係の定期的なアップデートや開発ツールのバージョンアップ、さらにCodecov全体90%達成という素晴らしいテスト改善まで達成しています！🚀📈
+
+セキュリティ強化やテスト環境の整備など、プロダクトの基盤をしっかり支える重要なタスクが盛りだくさんでしたね。この調子で次のスプリントも楽しくいきましょう！応援しています☕️
+
+_Total: 69 commits across 3 projects_
 
 <table>
   <tr>
@@ -37,7 +44,7 @@ _Total: 54 commits across 3 projects_
       <br />
       <sub><strong><a href="https://github.com/Hiroki-org/OpenShelf" target="_blank">OpenShelf</a></strong></sub>
       <br />
-      <sub>📊 50 commits (92.6%)</sub>
+      <sub>📊 61 commits (88.4%)</sub>
       <br />
       <sub>🔷 TypeScript </sub>
     </td>
@@ -48,7 +55,7 @@ _Total: 54 commits across 3 projects_
       <br />
       <sub><strong><a href="https://github.com/Hiroki-org/Audicle" target="_blank">Audicle</a></strong></sub>
       <br />
-      <sub>📊 4 commits (7.4%)</sub>
+      <sub>📊 8 commits (11.6%)</sub>
       <br />
       <sub>🔷 TypeScript ⭐ 1</sub>
     </td>
