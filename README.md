@@ -1,6 +1,6 @@
 <!-- weather-greeting:start -->
-# 🌍 ¡Hola! Día soleado☀️
-📍 Madrid: 14°C
+# 🌍 おはよう！大雪だね❄️
+📍 Sapporo: -8°C
 <!-- weather-greeting:end -->
 
 <!-- vscode-stats:start -->
@@ -24,15 +24,7 @@ _npm download statistics temporarily unavailable_
 ### 🤖 gemini2.5flashによる直近30日の活動サマリー
 
 直近30日間の活動サマリー:
-直近30日間でお疲れ様です！合計54回のコミットを確認しました。各リポジトリでの素晴らしい成果を振り返ってみましょう！✨
-
-📚 **OpenShelf**
-ステージングからメインへのリリース作業や、Dependabotを通じた開発・本番依存関係の定期的なアップデートをお疲れ様でした！🔧 また、`[OpenShelf]`ではvitestの互換性ツール更新やOSV脆弱性の修正といったセキュリティ向上、さらにテスト強化（Codecov全体90%達成やAPI・Webの未検証分岐65ケース追加など！）でコードの品質がグッと高まりましたね🎯
-
-🎵 **Audicle**
-`[Audicle]`では、Webアプリ用vercel依存関係のグループアップデート対応や、サポートされているTypeScriptバージョンを用いたLint修正が行われました！コードのクリーンさがしっかり保たれていますね👏
-
-セキュリティ対応からテストの拡充、細やかなメンテナンスまで大忙しの1ヶ月でしたね！素晴らしいパフォーマンスです。体調に気をつけながら、この調子で楽しく開発を進めていきましょう！🚀応援しています！
+直近30日間もお疲れ様でした！計54回のコミットで、コツ
 
 _Total: 54 commits across 3 projects_
 
