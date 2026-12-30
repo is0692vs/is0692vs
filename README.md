@@ -1,15 +1,15 @@
 <!-- weather-greeting:start -->
-# 🌍 Hello! Rather cloudy today☁️
-📍 London: 9°C
+# 🌍 Hello! Beautiful sunny day☀️
+📍 New York: 7°C
 <!-- weather-greeting:end -->
 
 <!-- vscode-stats:start -->
 🚀 VSCode Extensions:
-- **[Jules Extension](https://github.com/is0692vs/jules-extension)**: 7,868 installs | ⭐ 4.5/5 (2 ratings) | v1.6.2
+- **[Jules Extension](https://github.com/is0692vs/jules-extension)**: 7,869 installs | ⭐ 4.5/5 (2 ratings) | v1.6.2
 - **[Code Mantra](https://github.com/is0692vs/code-mantra)**: 17 installs | ⭐ No ratings yet | v1.1.9
 - **[Link Canvas](https://github.com/is0692vs/link-canvas)**: 81 installs | ⭐ No ratings yet | v0.1.3
 
-![VSCode Extension Stats](https://quickchart.io/chart?c=%7B%22type%22%3A%22line%22%2C%22data%22%3A%7B%22labels%22%3A%5B%222026-12-01%22%2C%222026-12-02%22%2C%222026-12-03%22%2C%222026-12-04%22%2C%222026-12-05%22%2C%222026-12-06%22%2C%222026-12-07%22%2C%222026-12-08%22%2C%222026-12-09%22%2C%222026-12-10%22%2C%222026-12-11%22%2C%222026-12-12%22%2C%222026-12-13%22%2C%222026-12-14%22%2C%222026-12-15%22%2C%222026-12-16%22%2C%222026-12-17%22%2C%222026-12-18%22%2C%222026-12-19%22%2C%222026-12-20%22%2C%222026-12-21%22%2C%222026-12-22%22%2C%222026-12-23%22%2C%222026-12-24%22%2C%222026-12-25%22%2C%222026-12-26%22%2C%222026-12-27%22%2C%222026-12-28%22%2C%222026-12-29%22%2C%222026-12-30%22%5D%2C%22datasets%22%3A%5B%7B%22label%22%3A%22Jules%20Extension%22%2C%22data%22%3A%5B7822%2C7827%2C7829%2C7831%2C7834%2C7836%2C7838%2C7839%2C7840%2C7841%2C7841%2C7844%2C7845%2C7845%2C7850%2C7851%2C7855%2C7860%2C7862%2C7862%2C7862%2C7862%2C7862%2C7864%2C7864%2C7867%2C7867%2C7868%2C7868%2C7868%5D%2C%22borderColor%22%3A%22%239966FF%22%2C%22backgroundColor%22%3A%22transparent%22%2C%22tension%22%3A0.4%7D%2C%7B%22label%22%3A%22Code%20Mantra%22%2C%22data%22%3A%5B17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%5D%2C%22borderColor%22%3A%22%23FF9F40%22%2C%22backgroundColor%22%3A%22transparent%22%2C%22tension%22%3A0.4%7D%2C%7B%22label%22%3A%22Link%20Canvas%22%2C%22data%22%3A%5B81%2C81%2C81%2C81%2C81%2C81%2C81%2C81%2C81%2C81%2C81%2C81%2C81%2C81%2C81%2C81%2C81%2C81%2C81%2C81%2C81%2C81%2C81%2C81%2C81%2C81%2C81%2C81%2C81%2C81%5D%2C%22borderColor%22%3A%22%23FF6384%22%2C%22backgroundColor%22%3A%22transparent%22%2C%22tension%22%3A0.4%7D%5D%7D%2C%22options%22%3A%7B%22title%22%3A%7B%22display%22%3Atrue%2C%22text%22%3A%22VSCode%20Extension%20Installs%22%7D%2C%22scales%22%3A%7B%22yAxes%22%3A%5B%7B%22ticks%22%3A%7B%22beginAtZero%22%3Atrue%7D%7D%5D%7D%7D%7D&width=800&height=400)
+![VSCode Extension Stats](https://quickchart.io/chart?c=%7B%22type%22%3A%22line%22%2C%22data%22%3A%7B%22labels%22%3A%5B%222026-12-01%22%2C%222026-12-02%22%2C%222026-12-03%22%2C%222026-12-04%22%2C%222026-12-05%22%2C%222026-12-06%22%2C%222026-12-07%22%2C%222026-12-08%22%2C%222026-12-09%22%2C%222026-12-10%22%2C%222026-12-11%22%2C%222026-12-12%22%2C%222026-12-13%22%2C%222026-12-14%22%2C%222026-12-15%22%2C%222026-12-16%22%2C%222026-12-17%22%2C%222026-12-18%22%2C%222026-12-19%22%2C%222026-12-20%22%2C%222026-12-21%22%2C%222026-12-22%22%2C%222026-12-23%22%2C%222026-12-24%22%2C%222026-12-25%22%2C%222026-12-26%22%2C%222026-12-27%22%2C%222026-12-28%22%2C%222026-12-29%22%2C%222026-12-30%22%5D%2C%22datasets%22%3A%5B%7B%22label%22%3A%22Jules%20Extension%22%2C%22data%22%3A%5B7822%2C7827%2C7829%2C7831%2C7834%2C7836%2C7838%2C7839%2C7840%2C7841%2C7841%2C7844%2C7845%2C7845%2C7850%2C7851%2C7855%2C7860%2C7862%2C7862%2C7862%2C7862%2C7862%2C7864%2C7864%2C7867%2C7867%2C7868%2C7868%2C7869%5D%2C%22borderColor%22%3A%22%239966FF%22%2C%22backgroundColor%22%3A%22transparent%22%2C%22tension%22%3A0.4%7D%2C%7B%22label%22%3A%22Code%20Mantra%22%2C%22data%22%3A%5B17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%2C17%5D%2C%22borderColor%22%3A%22%23FF9F40%22%2C%22backgroundColor%22%3A%22transparent%22%2C%22tension%22%3A0.4%7D%2C%7B%22label%22%3A%22Link%20Canvas%22%2C%22data%22%3A%5B81%2C81%2C81%2C81%2C81%2C81%2C81%2C81%2C81%2C81%2C81%2C81%2C81%2C81%2C81%2C81%2C81%2C81%2C81%2C81%2C81%2C81%2C81%2C81%2C81%2C81%2C81%2C81%2C81%2C81%5D%2C%22borderColor%22%3A%22%23FF6384%22%2C%22backgroundColor%22%3A%22transparent%22%2C%22tension%22%3A0.4%7D%5D%7D%2C%22options%22%3A%7B%22title%22%3A%7B%22display%22%3Atrue%2C%22text%22%3A%22VSCode%20Extension%20Installs%22%7D%2C%22scales%22%3A%7B%22yAxes%22%3A%5B%7B%22ticks%22%3A%7B%22beginAtZero%22%3Atrue%7D%7D%5D%7D%7D%7D&width=800&height=400)
 <!-- vscode-stats:end -->
 
 <!-- stats:start -->
@@ -24,16 +24,15 @@ _npm download statistics temporarily unavailable_
 ### 🤖 gemini2.5flashによる直近30日の活動サマリー
 
 直近30日間の活動サマリー:
-直近30日間、合計69件ものコミットお疲れ様です！🎉
-各リポジトリでの素晴らしい活動内容をまとめましたよ〜！
+直近30日間でお見事、合計69個ものコミットを行いましたね！本当にお疲れ様です 🎉 各リポジトリの活動は以下の通りです！
 
-📚 **OpenShelf** では、StagingからMainへのリリース作業をコツコツ進めつつ、`vitest`のバージョンアップ（v5.1.2への対応など）やツール互換性の修正を行いましたね！さらに、Codecovでテストカバレッジ全体90%を達成し自動PRの資格情報対応も完了するなど、品質向上へのこだわりが光っています✨ OSVの脆弱性修正や依存関係（DependabotやHonoなど）の定期的なアップデートもバッチリ対応されていて頼もしいです！
+📚 **OpenShelf** では、StagingからMainへのリリース作業や、Vitestの互換性ツールのアップデート、セキュリティ脆弱性の修正などが行われています！さらに、Codecovで全体90%を達成するなど、テスト体制の強化も素晴らしいですね 🚀 また、Dependabotを活用した依存関係の定期的なアップデートやHonoのバージョンアップなどもコツコツ進められています！
 
-🎧 **Audicle** では、Chrome拡張機能のビルド・テスト環境（npm ciやJestスイート）の復旧や、依存関係の整理（Babel 7 / Jest 30へのアライメント）に尽力されましたね！また、脆弱性アラートの解消や、サーバー側Supabaseクライアントのサービスロール移行・RLSマイグレーションといったセキュリティ強化の対応もお見事です🔒✨
+🎵 **Audicle** では、Chrome拡張機能におけるnpm ciとJestスイートの復旧作業や、大量の不要な依存関係の整理が行われました！セキュリティ面でも、脆弱なパッケージのオーバーライド対応や、サーバーのSupabaseクライアントをサービスロールへ移行しRLSマイグレーションを追加するなど、堅牢性を高める重要な修正がバッチリ完了しています 🛡️✨
 
-大規模なリファクタリングからセキュリティ・テスト環境の整備まで、手広く確実に成果を出されていて本当に素晴らしいです！この調子で次のスプリントも楽しんでいきましょう〜🚀応援しています！
+セキュリティ対策からテストの充実化、日々のメンテナンスまで幅広く取り組んでいて本当に素晴らしいですね！この調子で次の開発も楽しく進めていきましょう！応援しています ☕️😊
 
-_Total: 67 commits across 3 projects_
+_Total: 65 commits across 3 projects_
 
 <table>
   <tr>
@@ -44,7 +43,7 @@ _Total: 67 commits across 3 projects_
       <br />
       <sub><strong><a href="https://github.com/Hiroki-org/OpenShelf" target="_blank">OpenShelf</a></strong></sub>
       <br />
-      <sub>📊 61 commits (91.0%)</sub>
+      <sub>📊 61 commits (93.8%)</sub>
       <br />
       <sub>🔷 TypeScript </sub>
     </td>
@@ -55,7 +54,7 @@ _Total: 67 commits across 3 projects_
       <br />
       <sub><strong><a href="https://github.com/Hiroki-org/Audicle" target="_blank">Audicle</a></strong></sub>
       <br />
-      <sub>📊 6 commits (9.0%)</sub>
+      <sub>📊 4 commits (6.2%)</sub>
       <br />
       <sub>🔷 TypeScript ⭐ 1</sub>
     </td>
