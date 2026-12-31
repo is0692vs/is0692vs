@@ -1,6 +1,6 @@
 <!-- weather-greeting:start -->
-# 🌍 ¡Hola! Día soleado☀️
-📍 Buenos Aires: 22°C
+# 🌍 Hello! Cloudy day☁️
+📍 Chicago: -1°C
 <!-- weather-greeting:end -->
 
 <!-- vscode-stats:start -->
@@ -24,16 +24,17 @@ _npm download statistics temporarily unavailable_
 ### 🤖 gemini2.5flashによる直近30日の活動サマリー
 
 直近30日間の活動サマリー:
-直近30日間もお疲れ様でした！計65回のコミット、素晴らしい頑張りですね✨
+直近30日間もお疲れ様でした！合計65件のコミット、素晴らしいですね✨ 各リポジトリの活動は以下の通りです！
 
-各リポジトリの主な活動は以下の通りです！
+📚 **OpenShelf**
+ステージングからメインへのリリース作業や、Dependabotを通じた依存関係（dev-deps、vitest、honoなど）の細やかなアップデートをたくさんこなされていますね！さらに、OSV脆弱性の修正やセキュリティの強化、Codecovで全体カバレッジ90%を達成するなど、プロダクトの品質と安全性をしっかりと高めていて素晴らしいです🎉 認証やメタデータのテスト追加もバッチリですね！
 
-- **Audicle**では、Chrome拡張機能のテストスイートの復旧やCIの整備、さらにサーバー側Supabaseクライアントのセキュリティ移行（RLS対応）など、堅実な基盤強化とセキュリティ対策を進めましたね！🛡️
-- **OpenShelf**では、Dependabotを活用した依存関係の定期的なアップデートや脆弱性の修正（OSV Auto Fixの修復など）をはじめ、テストのCodecov全体90%達成や、ステージングからメインへのリリース作業など、プロダクトの品質向上と安定運用に大きく貢献されました！🚀
+🎵 **Audicle**
+Chrome拡張機能におけるnpm ciやJestスイートの復旧、テスト環境の整備を行いましたね！依存関係の脆弱性対応や、Supabaseクライアントのサービスロール移行・RLSマイグレーションなど、セキュリティ面も強力にブラッシュアップされています🛡️
 
-地道なメンテナンスやテスト拡充の積み重ねが本当に素晴らしいです。この調子で次のスプリントも楽しくいきましょう！応援しています！🌟
+大規模なリファクタリングやセキュリティ対応、テスト強化など、多岐にわたる素晴らしい成果が出ています。この調子で次のスプリントも楽しくいきましょう！応援しています🚀
 
-_Total: 65 commits across 3 projects_
+_Total: 38 commits across 3 projects_
 
 <table>
   <tr>
@@ -44,7 +45,7 @@ _Total: 65 commits across 3 projects_
       <br />
       <sub><strong><a href="https://github.com/Hiroki-org/OpenShelf" target="_blank">OpenShelf</a></strong></sub>
       <br />
-      <sub>📊 61 commits (93.8%)</sub>
+      <sub>📊 34 commits (89.5%)</sub>
       <br />
       <sub>🔷 TypeScript </sub>
     </td>
@@ -55,7 +56,7 @@ _Total: 65 commits across 3 projects_
       <br />
       <sub><strong><a href="https://github.com/Hiroki-org/Audicle" target="_blank">Audicle</a></strong></sub>
       <br />
-      <sub>📊 4 commits (6.2%)</sub>
+      <sub>📊 4 commits (10.5%)</sub>
       <br />
       <sub>🔷 TypeScript ⭐ 1</sub>
     </td>
