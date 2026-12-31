@@ -1,6 +1,6 @@
 <!-- weather-greeting:start -->
-# 🌍 Hello! Cloudy day☁️
-📍 Chicago: -1°C
+# 🌍 Hello! Partly cloudy today☁️
+📍 Miami: 22°C
 <!-- weather-greeting:end -->
 
 <!-- vscode-stats:start -->
@@ -24,17 +24,15 @@ _npm download statistics temporarily unavailable_
 ### 🤖 gemini2.5flashによる直近30日の活動サマリー
 
 直近30日間の活動サマリー:
-直近30日間もお疲れ様でした！合計65件のコミット、素晴らしいですね✨ 各リポジトリの活動は以下の通りです！
+直近30日間は計65件ものコミット、本当にお疲れ様です！🎉 各リポジトリでの素晴らしい活動内容をまとめました！
 
-📚 **OpenShelf**
-ステージングからメインへのリリース作業や、Dependabotを通じた依存関係（dev-deps、vitest、honoなど）の細やかなアップデートをたくさんこなされていますね！さらに、OSV脆弱性の修正やセキュリティの強化、Codecovで全体カバレッジ90%を達成するなど、プロダクトの品質と安全性をしっかりと高めていて素晴らしいです🎉 認証やメタデータのテスト追加もバッチリですね！
+📚 **OpenShelf** では、StagingからMainへのリリース作業やDependabotを活用した依存関係の定期的なアップデートをコツコツと進めてくださいましたね！さらに、Vitestの互換性ツール更新やセキュリティ脆弱性の修正（OSV Auto Fixワークフローの修復含む）、そしてテストコードの網羅性を高めてCodecov全体90%達成を果たすなど、プロダクトの品質と安全性がぐっと向上していて素晴らしいです✨ 認証やメタデータのテスト追加も頼もしいですね！
 
-🎵 **Audicle**
-Chrome拡張機能におけるnpm ciやJestスイートの復旧、テスト環境の整備を行いましたね！依存関係の脆弱性対応や、Supabaseクライアントのサービスロール移行・RLSマイグレーションなど、セキュリティ面も強力にブラッシュアップされています🛡️
+🎧 **Audicle** では、Chrome拡張機能のテストスイート復旧や、大量の不要な依存関係の整理・Jest 30への移行などのCI/CD整備をお見事に対応されましたね！また、Dependabotによるセキュリティアラートの一斉解消や、サーバー側のSupabaseクライアントのサービスロール移行・RLSマイグレーションといったセキュリティ強化もバッチリ完了しています🔒
 
-大規模なリファクタリングやセキュリティ対応、テスト強化など、多岐にわたる素晴らしい成果が出ています。この調子で次のスプリントも楽しくいきましょう！応援しています🚀
+全体を通して、保守性・安全性を高める堅実なメンテナンスとテスト充実に力を注がれた1ヶ月でしたね。この調子で次の開発も楽しく進めていきましょう！応援しています🚀
 
-_Total: 38 commits across 3 projects_
+_Total: 35 commits across 3 projects_
 
 <table>
   <tr>
@@ -45,7 +43,7 @@ _Total: 38 commits across 3 projects_
       <br />
       <sub><strong><a href="https://github.com/Hiroki-org/OpenShelf" target="_blank">OpenShelf</a></strong></sub>
       <br />
-      <sub>📊 34 commits (89.5%)</sub>
+      <sub>📊 31 commits (88.6%)</sub>
       <br />
       <sub>🔷 TypeScript </sub>
     </td>
@@ -56,7 +54,7 @@ _Total: 38 commits across 3 projects_
       <br />
       <sub><strong><a href="https://github.com/Hiroki-org/Audicle" target="_blank">Audicle</a></strong></sub>
       <br />
-      <sub>📊 4 commits (10.5%)</sub>
+      <sub>📊 4 commits (11.4%)</sub>
       <br />
       <sub>🔷 TypeScript ⭐ 1</sub>
     </td>
